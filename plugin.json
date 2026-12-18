@@ -1,0 +1,17 @@
+{
+  "name": "pro-freelance-client-boundary-system",
+  "displayName": "Managing Freelance Client Expectations, Revisions, and Payment Terms (Quản lý kỳ vọng khách hàng Freelance, số lần sửa và điều khoản thanh toán)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-freelance-client-boundary-system",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Managing Freelance Client Expectations, Revisions, and Payment Terms | Quản lý kỳ vọng khách hàng Freelance, số lần sửa và điều khoản thanh toán - Thiết lập quy trình onboarding khách",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-freelance-client-boundary-system (Quản lý kỳ vọng khách hàng Freelance, số lần sửa và điều khoản thanh toán) to my current task",
+    "Validate inputs and checklist for pro-freelance-client-boundary-system"
+  ]
+}
